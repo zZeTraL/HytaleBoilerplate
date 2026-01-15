@@ -1,0 +1,19 @@
+{
+  "Group": "HytaleBoilerPlate",
+  "Name": "HytaleBoilerplate",
+  "Version": "1.0.0",
+  "Description": "A Hytale Boilerplate Plugin",
+  "Authors": [
+    {
+      "Name": "zZeTraL",
+      "Email": "N/A",
+      "Url": "N/A"
+    }
+  ],
+  "Website": "https://github.com/zzetral/HytaleBoilerplate",
+  "Main": "com.zzetral.hytaleboilerplate.HytaleBoilerplate",
+  "ServerVersion": "*",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "DisabledByDefault": false
+}
